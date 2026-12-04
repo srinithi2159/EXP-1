@@ -44,7 +44,8 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
- 
+ <img width="1270" height="831" alt="Screenshot 2026-10-09 160659" src="https://github.com/user-attachments/assets/d5b7ee9a-2822-4548-95a4-2ce5b6ed2401" />
+
 
 
 b.  KCL:
