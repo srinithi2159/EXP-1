@@ -61,7 +61,9 @@ a.   KVL:
 
 
 b.  KCL:
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-05 at 10 05 36 PM" src="https://github.com/user-attachments/assets/0979e055-fbf3-4204-9df9-9c118e462033" />
 
+<img width="1280" height="960" alt="KCLL" src="https://github.com/user-attachments/assets/71901377-a74a-4dfe-bc66-3a4380ea471a" />
 
 
 
