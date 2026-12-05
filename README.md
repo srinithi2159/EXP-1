@@ -49,12 +49,13 @@ a.   KVL:
 
 
 b.  KCL:
- 
+ <img width="1505" height="1045" alt="WhatsApp Image 2026-12-05 at 9 05 18 PM" src="https://github.com/user-attachments/assets/20f6f2fa-da7d-48d4-b25a-bc40e538f7e6" />
+
 
 Calculation:
 
 a.   KVL:
- 
+
 
 
 b.  KCL:
@@ -66,10 +67,12 @@ Tabulation:
 
 a.   KVL:
  
+<img width="1600" height="518" alt="WhatsApp Image 2026-12-05 at 9 09 43 PM" src="https://github.com/user-attachments/assets/86447fd8-0ead-41e4-9d15-4333a8012b3b" />
 
 
 b.  KCL:
 
+<img width="1600" height="695" alt="kcl" src="https://github.com/user-attachments/assets/d4f2b955-1d71-45ac-b3d2-d0b21803f62f" />
 
 
 RESULT:
