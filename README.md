@@ -56,6 +56,8 @@ Calculation:
 
 a.   KVL:
 
+<img width="1600" height="1154" alt="WhatsApp Image 2026-12-05 at 9 13 48 PM" src="https://github.com/user-attachments/assets/cbdb7447-a5e6-4301-ae23-864efe06b590" />
+<img width="1600" height="809" alt="WhatsApp Image 2026-12-05 at 9 13 49 PM" src="https://github.com/user-attachments/assets/e0b53a7f-4915-4158-b785-25eeda902fe2" />
 
 
 b.  KCL:
